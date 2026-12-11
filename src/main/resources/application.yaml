@@ -16,6 +16,7 @@ shakespeare:
     dbpath: data
 
 server:
+  port: 8080
   tomcat:
     # Tomcat's default limit for response headers is 8 KB. The largest scene of
     # Macbeth (Act IV, Scene III, 65 speeches) needs about 4.4 KB of Link header
